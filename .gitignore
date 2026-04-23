@@ -1,0 +1,11 @@
+cat <<EOF > .gitignore
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+db.sqlite3
+/media/
+/static/
+.vscode/
+.idea/
+EOF
