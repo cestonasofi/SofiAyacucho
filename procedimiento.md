@@ -12,7 +12,7 @@ Antes de comenzar con Docker, es fundamental tener el proyecto bajo control de v
 git init
 
 # 2. Vincular con tu repositorio remoto en GitHub
-git remote add origin https://github.com/fiemcasals/softAyacucho.git
+git remote add origin https://github.com/fiemcasals/softAyacucho.git https://github.com/fiemcasals/softAyacucho.git
 
 # 3. Crear un archivo .gitignore básico para no subir basura
 cat <<EOF > .gitignore
